@@ -1,6 +1,6 @@
 cask "fastcut" do
-  version "1.0.2"
-  sha256 "b18414edcb50cf1fe021cd3233516b0fa51d872628f169fd5673e4e40b932d19"
+  version "2.0.0"
+  sha256 "443583b2494373ac1b7b08186a946821436fb71e3c65bd891f82bd65479a56cc"
 
   url "https://github.com/7757/FastCut/releases/download/v#{version}/FastCut-#{version}-macOS.zip"
   name "FastCut"
